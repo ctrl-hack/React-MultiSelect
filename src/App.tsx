@@ -1,6 +1,8 @@
 import { useState } from "react";
 import ReactDOM from "react-dom";
 import MultiSelect, { Option } from "./MultiSelect";
+// TypeScript does not have a declaration for the stylesheet import.
+// @ts-ignore
 import "./styles.css";
 
 const options = [
